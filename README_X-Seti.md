@@ -1,9 +1,6 @@
 # Atmosphere Widget v1.0 - X-Seti - Aug 14 2025
 A reimagined version of Weather Widget 2 — now with a living atmosphere.
 
-This project was replaced by https://github.com/X-Seti/Atmosphere
-
-OLD readme...
 ## Code here is for resources only  (Discontinued)
 This project has been replaced with https://github.com/X-Seti/Atmosphere
 
